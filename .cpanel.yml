@@ -7,3 +7,4 @@ deployment:
         - /bin/cp festival.html $DEPLOYPATH
         - /bin/cp team.html $DEPLOYPATH
         - /bin/cp -R assets $DEPLOYPATH
+        - /bin/cp .htaccess $DEPLOYPATH
